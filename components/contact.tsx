@@ -9,15 +9,15 @@ export function Contact() {
 
   const handleWhatsApp = () => {
     const message = encodeURIComponent('Bonjour, je suis intéressé par vos services de panneaux solaires')
-    window.open(`https://wa.me/216${t.contact.phone.replace(/\s/g, '')}?text=${message}`, '_blank')
+    window.open(`https://wa.me/21625682604?text=${message}`, '_blank')
   }
 
   const handleFacebook = () => {
-    window.open('https://facebook.com/solarioergy', '_blank')
+    window.open('https://www.facebook.com/profile.php?id=61588023893445', '_blank')
   }
 
   const handleEmail = () => {
-    window.location.href = 'mailto:contact@solarioenergy.tn'
+    window.location.href = 'mailto:nsirabassem3@gmail.com'
   }
 
   return (

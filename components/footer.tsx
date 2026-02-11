@@ -69,11 +69,11 @@ export function Footer() {
                 <Phone className="w-4 h-4 flex-shrink-0" />
                 <span className="truncate">+216 25 682 604</span>
               </a>
-              <a href="https://wa.me/216" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-gray-300 hover:text-[#DC8C00] transition-colors text-sm sm:text-base">
+              <a href="https://wa.me/21625682604" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-gray-300 hover:text-[#DC8C00] transition-colors text-sm sm:text-base">
                 <MessageCircle className="w-4 h-4 flex-shrink-0" />
                 {t.footer.whatsapp}
               </a>
-              <a href="https://facebook.com/solarioenergy" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-gray-300 hover:text-[#DC8C00] transition-colors text-sm sm:text-base">
+              <a href="https://www.facebook.com/profile.php?id=61588023893445" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-gray-300 hover:text-[#DC8C00] transition-colors text-sm sm:text-base">
                 <Facebook className="w-4 h-4 flex-shrink-0" />
                 {t.footer.facebook}
               </a>

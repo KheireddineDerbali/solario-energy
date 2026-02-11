@@ -21,7 +21,7 @@ export function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
 
   const navLinks = [
-    { key: 'about', id: 'about' },
+    { key: 'home', id: 'home' },
     { key: 'projects', id: 'projects' },
     { key: 'services', id: 'services' },
     { key: 'founder', id: 'founder' },
